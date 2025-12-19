@@ -192,7 +192,7 @@ const main = async () => {
 
   console.info(`Only contacts that have email will be imported (${contactsWithEmail.length}/${contacts.length})`)
 
-  await importVcardContacts(contacts, args, { batchSize: 1000, batchTimeoutSec: 0, startIndex: 0 })
+  await importVcardContacts(contactsWithEmail, args, { batchSize: 1000, batchTimeoutSec: 0, startIndex: 0 })
 
   console.info('All done')
 }
